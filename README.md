@@ -18,6 +18,8 @@ StandUp is a small application that will periodically remind you to stand up and
 
 Download the latest archive file matching your OS from the GitHub [releases page](https://github.com/dykstrom/standup/releases), and extract it somewhere on your hard drive.
 
+There is no separate archive for Windows on Arm (arm64). Download the Windows x86_64 archive instead. Windows 11 can run it through emulation.
+
 
 ## Using
 
