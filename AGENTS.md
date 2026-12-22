@@ -12,7 +12,7 @@ StandUp is a small desktop application for Linux, macOS, and Windows that remind
 | User interface | JavaFX with FXML files |
 | Styling | jbootx theme (`bootstrap3.css`) |
 | Data | One JSON settings file, `~/.config/standup/config.json`, read and written with Gson |
-| Testing | JUnit 5 |
+| Testing | JUnit |
 | Build and packages | Maven. `jlink` builds the bundled Java runtime |
 
 ## Directory index
