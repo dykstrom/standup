@@ -29,7 +29,11 @@ jobs:
     needs: verify-branch
 
     strategy:
+      fail-fast: false
       matrix:
+        # There is no Windows arm64 build, because OpenJFX publishes no JavaFX libraries for it.
+        # Liberica Full JDK 25 includes JavaFX for Windows arm64, but without the media
+        # libraries that play sounds. Windows 11 on Arm can run the x86_64 build instead.
         include:
           - os: ubuntu-latest
             os-name: linux
