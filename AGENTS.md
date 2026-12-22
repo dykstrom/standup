@@ -60,3 +60,4 @@ docs/
 - **A missing translation doesn't fail.** `I18n.get` returns the key itself, so the user sees the key.
 - **Set OK and Cancel button text in each dialog's controller.** Otherwise JavaFX uses its own translations, not the app's.
 - **Closing the last window doesn't stop the app.** `StandUp` calls `Platform.setImplicitExit(false)` so reminders keep running. To stop the app, use `MainController.exit()`.
+- **Add each new README image to `src/assembly/bin.xml`.** The release archives contain `README.md` and only the images that this file lists by name. The build doesn't fail if one is missing.
