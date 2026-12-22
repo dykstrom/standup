@@ -23,11 +23,11 @@ Download the latest archive file matching your OS from the GitHub [releases page
 
 Double-click the start script, or run it from the command line. The start script is `standup` for Linux and macOS, and `standup.bat` for Windows.
 
-<img src="docs/main.png" alt="Main window" width="300"/>
+<img src="main.png" alt="Main window" width="300"/>
 
 Click the `Hide` button to hide the application window and be reminded later. Click `File | Settings...` to configure things like how often you want to be reminded, and what messages to display. Enjoy!
 
-<img src="docs/settings.png" alt="Settings dialog" width="300"/>
+<img src="settings.png" alt="Settings dialog" width="300"/>
 
 ---
 
